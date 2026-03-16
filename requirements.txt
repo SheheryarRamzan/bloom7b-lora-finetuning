@@ -1,0 +1,7 @@
+bitsandbytes
+datasets
+accelerate
+loralib
+huggingface-hub
+git+https://github.com/huggingface/transformers.git@main
+git+https://github.com/huggingface/peft.git
